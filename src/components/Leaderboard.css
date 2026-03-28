@@ -1,0 +1,120 @@
+.leaderboard-section {
+  font-family: 'Goldman', sans-serif;
+  background-color: #000; /* True black background */
+  padding: 40px 20px;
+
+  color: #fff;
+}
+
+.leaderboard-heading {
+  text-align: center;
+  font-size: 32px;
+  color: #ffcb05;
+  margin-bottom: 30px;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 15px 20px;
+  text-align: center;
+  color: #f1f1f1;
+  font-size: 18px;
+  word-break: break-word;
+}
+
+.leaderboard-table th {
+  background-color: #333;
+  color: #ffcb05;
+  font-weight: bold;
+}
+
+.leaderboard-table tr:nth-child(even) {
+  background-color: #1f1f1f;
+}
+
+.leaderboard-table tr:nth-child(odd) {
+  background-color: #151515;
+}
+
+.leaderboard-table tr:hover {
+  background-color: #2a2a2a;
+  transition: background-color 0.2s ease;
+}
+.leaderboard-date {
+  text-align: center;
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 10px; /* Add spacing below the date */
+}
+
+.leaderboard-subtext {
+  text-align: center;
+  font-size: 15px;
+  color: #aaa;
+  margin-bottom: 25px; /* Add spacing below the line */
+}
+
+.leaderboard-subtext span {
+  color: white;
+  font-weight: 500;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .leaderboard-table th,
+  .leaderboard-table td {
+    font-size: 16px;
+    padding: 12px 10px;
+  }
+
+  .leaderboard-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+.leaderboard-pagination {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.leaderboard-pagination button {
+  background-color: #1e1e1e;
+  color: #fff;
+  font-family: 'Goldman', sans-serif;
+  padding: 8px 14px;
+  border: 1px solid #ff4c4c;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.leaderboard-pagination button:hover,
+.leaderboard-pagination button.active {
+  background-color: #feabab;
+  color: #1e1e1e;
+}
+.leaderboard-page-indicator {
+  text-align: center;
+  font-size: 14px;
+  color: #bbb;
+  margin-top: 10px;
+}
+
+.leaderboard-pagination button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,38 @@
+.testimonial-alert {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Goldman', sans-serif;
+  padding: 14px 24px;
+  border-radius: 8px;
+  z-index: 9999;
+  animation: slideDown 0.3s ease-out;
+  color: #ffffff;
+  border: 1px solid;
+}
+
+/* Success alert: Green */
+.testimonial-alert.success {
+  background-color: #1e1e1e;
+  color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+/* Error alert: Red */
+.testimonial-alert.error {
+  background-color: #1e1e1e;
+  color: #ff4c4c;
+  border-color: #ff4c4c;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translate(-50%, -20px);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}

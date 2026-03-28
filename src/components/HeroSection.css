@@ -1,0 +1,212 @@
+.hc-hero-section {
+  width: 100%;
+  height: 100vh;
+  max-height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Goldman', sans-serif;
+  overflow-x: hidden;
+   background-repeat: no-repeat;
+}
+
+.hc-hero-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.hc-hero-left {
+  flex: 1;
+  min-width: 250px;
+}
+
+.hc-hero-quote {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hc-hero-subtext {
+  font-size: 1.2rem;
+  font-family: 'Goldman', cursive;
+  color: #ffc107;
+  line-height: 1.6;
+}
+
+.hc-hero-made-with {
+  font-style: italic;
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffc107;
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+.hc-hero-right {
+  flex-shrink: 0;
+}
+
+.hc-login-btn {
+  background-color: transparent;
+  border: 2px solid #ffc107;
+  color: #ffc107;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.hc-login-btn:hover {
+  background-color: #ffc107;
+  color: black;
+}
+
+@media screen and (max-width: 768px) {
+    /* .hc-hero-section {
+    height: 80vh; 
+    max-height: 85vh; 
+  } */
+  .hc-hero-overlay {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hc-hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;.hc-hero-section {
+  width: 100%;
+  height: 100vh;
+  max-height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Goldman', sans-serif;
+}
+
+.hc-hero-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.hc-hero-left {
+  flex: 1;
+  min-width: 250px;
+}
+
+.hc-hero-quote {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hc-hero-subtext {
+  font-size: 1.2rem;
+  font-family: 'Goldman', cursive;
+  color: #ffc107;
+  line-height: 1.6;
+}
+
+.hc-hero-made-with {
+  font-style: italic;
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffc107;
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+.hc-hero-right {
+  flex-shrink: 0;
+}
+
+.hc-login-btn {
+  background-color: transparent;
+  border: 2px solid #ffc107;
+  color: #ffc107;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.hc-login-btn:hover {
+  background-color: #ffc107;
+  color: black;
+}
+
+/* Responsive Enhancements */
+@media screen and (max-width: 768px) {
+  .hc-hero-overlay {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hc-hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hc-hero-quote {
+    font-size: 1.8rem;
+  }
+
+  .hc-hero-subtext {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .hc-hero-made-with {
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  .hc-hero-right {
+    margin-top: 2rem;
+  }
+
+  .hc-login-btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+  }
+}
+
+  }
+
+  .hc-hero-quote {
+    font-size: 1.8rem;
+  }
+
+  .hc-hero-subtext {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .hc-hero-made-with {
+    margin-top: 1rem;
+    text-align: center;
+  }
+}

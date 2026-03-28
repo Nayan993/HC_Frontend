@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman&display=swap');
+
+.profile-card-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 15, 15, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  font-family: 'Goldman', cursive;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.profile-card {
+  background: #1e1e1e;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  width: 700px;
+  max-width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  flex-wrap: wrap;
+}
+
+.profile-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.profile-left, .profile-right {
+  padding: 30px;
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.profile-pic-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid gold;
+  margin-bottom: 15px;
+}
+
+.profile-file-input {
+  margin-bottom: 10px;
+  text-align: center;
+  color: white;
+}
+
+.profile-save-btn, .profile-logout-btn {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  width: 100%;
+  max-width: 200px;
+}
+
+.profile-logout-btn {
+  margin-top: 40px;
+  background: crimson;
+  color: white;
+}
+.leetcode-section {
+  margin-top: 20px;
+}
+
+.leetcode-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  font-family: 'Goldman', sans-serif;
+  border: 1px solid #555;
+  background-color: #222;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.leetcode-save-btn {
+  background-color: #444;
+  color: gold;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: 'Goldman', sans-serif;
+  border-radius: 4px;
+}
+
+.leetcode-save-btn:hover {
+  background-color: #666;
+}
+
+/* Responsive stack layout on smaller screens */
+@media (max-width: 600px) {
+  .profile-card {
+    flex-direction: column;
+  }
+
+  .profile-left, .profile-right {
+    padding: 20px;
+  }
+
+  .profile-save-btn, .profile-logout-btn {
+    width: 120%;
+  }
+}

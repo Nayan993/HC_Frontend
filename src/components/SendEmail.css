@@ -1,0 +1,51 @@
+.send-email-container {
+  background-color: #111;
+  color: #fff;
+  font-family: "Goldman", sans-serif;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.send-email-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #f5c518;
+}
+
+.send-email-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.send-email-container input,
+.send-email-container textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.send-email-container textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.send-email-container button {
+  background-color: #f5c518;
+  color: #111;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.send-email-container button:hover {
+  background-color: #ffda3d;
+}

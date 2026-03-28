@@ -1,0 +1,57 @@
+.books-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #000000;
+  color: #fff;
+  font-family: 'Goldman', sans-serif;
+}
+
+.books-heading {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.books-subtext {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  color: #aaa;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.book-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 250px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.book-name {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.download-btn {
+  background: #ffc107;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.download-btn:hover {
+  background: #bc8e04;
+}

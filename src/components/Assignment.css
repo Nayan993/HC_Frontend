@@ -1,0 +1,181 @@
+/* ===== Scope everything to this component ===== */
+@import url('https://fonts.googleapis.com/css2?family=Goldman&display=swap');
+*{
+  font-family: 'Goldman', cursive;
+}
+.assignment-container {
+  background:#000;
+  color:#fff;
+  font-family:'Goldman', sans-serif;
+  min-height:100vh;
+  padding:48px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+
+/* Headings */
+.assignment-heading{
+  font-size:2.6rem;
+  line-height:1.15;
+  margin:0 0 8px 0;
+}
+.assignment-subheading{
+  font-size:1.2rem;
+  color:#cfcfcf;
+  margin:0 0 28px 0;
+}
+
+/* Form groups (Reg No, Semester, Subject, Show button) */
+.form-group{
+  width:100%;
+  max-width:720px;
+  margin:14px 0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+.form-group label{
+  color:#d4af37;
+  font-size:1rem;
+}
+
+/* Inputs / Selects */
+.form-group input[type="text"],
+.form-group select{
+  width:min(520px, 92vw);
+  padding:12px 16px;
+  background:#111;
+  color:#fff;
+  border:2px solid #d4af37;
+  border-radius:12px;
+  outline:none;
+  transition:box-shadow .2s ease, border-color .2s ease, background .2s ease;
+  text-align:center;
+}
+
+.form-group input[type="text"]::placeholder{
+  color:#b7b7b7;
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus{
+  box-shadow:0 0 0 3px rgba(212,175,55,.25);
+}
+
+.form-group select:disabled,
+.form-group input[type="text"]:disabled{
+  background:#1a1a1a;
+  border-color:#3a3a3a;
+  color:#8a8a8a;
+  cursor:not-allowed;
+  box-shadow:none;
+  opacity:.8;
+}
+
+/* Buttons (Verify + Show Assignments) */
+.form-group button{
+  padding:12px 28px;
+  font-size:1rem;
+  font-weight:700;
+  border:none;
+  border-radius:12px;
+  background:#d4af37;
+  color:#000;
+  cursor:pointer;
+  transition:transform .08s ease, filter .2s ease;
+}
+.form-group button:hover{ filter:brightness(1.06); }
+.form-group button:active{ transform:translateY(1px); }
+.form-group button:disabled{
+  background:#2a2a2a;
+  color:#8a8a8a;
+  cursor:not-allowed;
+}
+
+/* ===== Table area ===== */
+.assignment-table-container{
+  margin-top:32px;
+  width:100%;
+  max-width:980px;
+  border:1px solid #2e2e2e;         /* mild border */
+  border-radius:14px;
+  background:#101010;                 /* slightly lighter than page bg */
+  box-shadow:0 8px 28px rgba(0,0,0,.35);
+  overflow:hidden;
+}
+
+/* horizontal scroll on small screens */
+.assignment-table-container{
+  overflow-x:auto;
+}
+
+/* Table */
+.assignment-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:640px; /* keep columns readable on narrow screens */
+}
+
+.assignment-table thead th{
+  background:#191919;
+  color:#d4af37;
+  padding:14px 12px;
+  font-size:1.05rem;
+  border-bottom:1px solid #2e2e2e;
+  position:sticky;
+  top:0;
+  z-index:1;
+}
+
+.assignment-table tbody td{
+  padding:14px 12px;
+  border-bottom:1px solid #262626;
+  color:#f1f1f1;
+}
+
+.assignment-table tbody tr:hover{
+  background:#151515;
+}
+
+/* Download link as a subtle button */
+.assignment-table a{
+  display:inline-block;
+  padding:8px 14px;
+  border:2px solid #d4af37;
+  border-radius:10px;
+  color:#d4af37;
+  text-decoration:none;
+  font-weight:700;
+  transition:background .2s ease, color .2s ease;
+}
+.assignment-table a:hover{
+  background:#d4af37;
+  color:#000;
+}
+
+/* Empty state */
+.no-assignments{
+  padding:22px;
+  color:#9a9a9a;
+  font-size:1.05rem;
+}
+
+/* ===== Mobile tweaks ===== */
+@media (max-width:640px){
+  .assignment-heading{ font-size:2.1rem; }
+  .assignment-subheading{ font-size:1.05rem; }
+
+  .form-group{ max-width:520px; }
+  .form-group input[type="text"],
+  .form-group select{ width:100%; }
+
+  .assignment-table thead th,
+  .assignment-table tbody td{
+    padding:12px 10px;
+    font-size:.95rem;
+  }
+}

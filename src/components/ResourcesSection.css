@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman&display=swap');
+
+.resources-container {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 20px;
+  font-family: 'Goldman', cursive;
+  text-align: center;
+}
+
+.resources-heading {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.resources-subheading {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: #ffc107;
+}
+
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.resource-card {
+  background-color: #1a1a1a;
+  border-radius: 20px;
+  padding: 20px;
+  width: 100%;
+  max-width: 320px;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.resource-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.resource-title {
+  font-size: 1.3rem;
+  margin: 0;
+  color: #fff;
+}
+
+.resource-subtitle {
+  font-size: 0.95rem;
+  color: #ffc107;
+  margin-top: 8px;
+}
+/* Modal overlay for FrontendResources */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.overlay-card {
+  background-color: #121212;
+  padding: 2rem;
+  border-radius: 10px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  width: 95%;
+  max-width: 1000px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  font-family: 'Goldman', sans-serif;
+}
+
+.close-overlay {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: #ffc107;
+  cursor: pointer;
+}
